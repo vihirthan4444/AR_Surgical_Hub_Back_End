@@ -91,11 +91,27 @@ app.put('/api/info', async (req: Request, res: Response) => {
     });
 });
 
-// Initialize DB then start server
-Database.getDb().then(() => {
-    app.listen(port, () => {
-        console.log(`Server is running on port ${port}`);
-    });
-}).catch(err => {
-    console.error("Failed to initialize database", err);
-});
+// For Vercel, we need to export the app.
+// Serverless environments might not support top-level await perfectly or might reuse instances.
+// We'll wrap the logic to ensure DB is ready before handling requests.
+
+const startServer = async () => {
+    try {
+        await Database.getDb();
+        if (process.env.NODE_ENV !== 'production' && require.main === module) {
+            app.listen(port, () => {
+                console.log(`Server is running on port ${port}`);
+            });
+        }
+    } catch (err) {
+        console.error("Failed to initialize database", err);
+    }
+};
+
+startServer();
+
+// Export for Vercel Serverless
+export default async (req: Request, res: Response) => {
+    await Database.getDb(); // Ensure DB is initialized (re-entrant safe)
+    app(req, res);
+};
