@@ -1,0 +1,142 @@
+{
+  "products": [
+    {
+      "id": "1",
+      "name": "METZENBAUM SCISSORS 18CM",
+      "category": "Scissors",
+      "subcategory": "Metzenbaum",
+      "price": 129.99,
+      "originalPrice": 150,
+      "discount": "-13%",
+      "image": "https://images.unsplash.com/photo-1516549655169-df83a0774514?auto=format&fit=crop&q=80&w=600",
+      "views": 124
+    },
+    {
+      "id": "2",
+      "name": "ADSON FORCEPS 1X2 TEETH",
+      "category": "Forceps",
+      "subcategory": "Adson",
+      "price": 75.5,
+      "image": "https://images.unsplash.com/photo-1579154235602-3c2cfa99595a?auto=format&fit=crop&q=80&w=600",
+      "views": 230
+    },
+    {
+      "id": "3",
+      "name": "YANKAUER SUCTION TUBE",
+      "category": "Suction Tubes",
+      "subcategory": "Standard",
+      "price": 45,
+      "originalPrice": 55,
+      "discount": "-18%",
+      "image": "https://images.unsplash.com/photo-1581594658553-3591113c013a?auto=format&fit=crop&q=80&w=600",
+      "views": 89
+    },
+    {
+      "id": "4",
+      "name": "MAYO HEGAR NEEDLE HOLDER",
+      "category": "Needle Holders",
+      "subcategory": "Mayo-Hegar",
+      "price": 95.25,
+      "image": "https://images.unsplash.com/photo-1603398938378-e54eab446f21?auto=format&fit=crop&q=80&w=600",
+      "views": 312
+    },
+    {
+      "id": "5",
+      "name": "SCALPEL HANDLE #3",
+      "category": "Handles",
+      "subcategory": "Scalpel Handles",
+      "price": 12.99,
+      "image": "https://images.unsplash.com/photo-1576091160550-2173dba999ef?auto=format&fit=crop&q=80&w=600",
+      "views": 542
+    },
+    {
+      "id": "6",
+      "name": "OPERATING SCISSORS STR S/B",
+      "category": "Scissors",
+      "subcategory": "Operating",
+      "price": 34.5,
+      "originalPrice": 40,
+      "discount": "-14%",
+      "image": "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&q=80&w=600",
+      "views": 110
+    },
+    {
+      "id": "7",
+      "name": "KELLY FORCEPS CURVED 14CM",
+      "category": "Forceps",
+      "subcategory": "Kelly",
+      "price": 58,
+      "image": "https://images.unsplash.com/photo-1583324113626-70df0f43aa2b?auto=format&fit=crop&q=80&w=600",
+      "views": 156
+    },
+    {
+      "id": "8",
+      "name": "IRIS SCISSORS STR 11.5CM",
+      "category": "Scissors",
+      "subcategory": "Iris",
+      "price": 28.9,
+      "image": "https://images.unsplash.com/photo-1584017911766-d451b3d0e843?auto=format&fit=crop&q=80&w=600",
+      "views": 92
+    }
+  ],
+  "categories": {
+    "Scissors": [
+      "Metzenbaum",
+      "Mayo",
+      "Iris",
+      "Operating",
+      "Lister Bandage"
+    ],
+    "Forceps": [
+      "Adson",
+      "Kelly",
+      "Mosquito",
+      "Iris",
+      "Tissue"
+    ],
+    "Needle Holders": [
+      "Mayo-Hegar",
+      "Castroviejo",
+      "Mathieu"
+    ],
+    "Suction Tubes": [
+      "Yankauer",
+      "Frazier",
+      "Poole"
+    ],
+    "Handles": [
+      "Scalpel Handles",
+      "Blade Removers"
+    ]
+  },
+  "users": [
+    {
+      "name": "Dr. Sameera Perera",
+      "email": "sameera@hospital.lk",
+      "role": "Medical Professional"
+    },
+    {
+      "name": "Anura de Silva",
+      "email": "anura@email.com",
+      "role": "Customer"
+    },
+    {
+      "name": "Administrator",
+      "email": "admin@arsurgical.com",
+      "role": "Admin"
+    }
+  ],
+  "companyInfo": {
+    "address": "123 Healthcare Plaza, Colombo 07, Sri Lanka",
+    "phone": "+94 11 234 5678",
+    "email": "contact@arsurgical.lk",
+    "regNo": "PV-123456",
+    "description": "AR Surgical Hub is a leading provider of high-precision surgical instruments and medical equipment in Sri Lanka.",
+    "workingHours": "Mon - Sat: 8:00 AM - 6:00 PM"
+  },
+  "settings": {
+    "storeName": "AR SURGICAL HUB",
+    "logoUrl": null,
+    "bannerText": "🎉 Free Health Check Sundays at AR Surgical Hub! Check your Sugar, BP, Weight, Height, BMI & Pulse — absolutely FREE every Sunday from 9:00 AM to 2:00 PM"
+  }
+}
